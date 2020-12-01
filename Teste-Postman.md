@@ -1,5 +1,8 @@
 
-# Exemplo de testes via Postman
+# Branch:  exemplo-api-rest-utilizando-jpa-jpql
+
+### Crud de Exemplo JPA + JPQL de testes via Postman
+
 
 ### GET
 
