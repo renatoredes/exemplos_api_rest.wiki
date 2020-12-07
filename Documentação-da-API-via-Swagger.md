@@ -1,5 +1,5 @@
 # Tela inicial
-- Após baixar a banch e fazer as configurações de banco de dados necessárias, rode o projeto e vá para [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html) como na imagem a seguir.
+- Após baixar a banch: adicao-swagger e fazer as configurações de banco de dados necessárias, rode o projeto e vá para [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html) como na imagem a seguir.
 
 ![](https://github.com/renatoredes/exemplos_api_rest/blob/adicao-swagger/screenshot/swagger_tela_inicial.png)
 
