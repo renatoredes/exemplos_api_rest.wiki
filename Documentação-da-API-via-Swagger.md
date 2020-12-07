@@ -18,3 +18,6 @@
 -- Por fim.
 
 ![](https://github.com/renatoredes/exemplos_api_rest/blob/adicao-swagger/screenshot/swagger_tela_listar_consultas_3.png)
+
+
+- O mesmo se aplica para adicionar, editar ou excluir um registro. É uma boa prática usar essa documentação para ajudar quem for desenvolver o Frontend, inclusive se for você mesmo. Dessa forma ele sabe quais endpoints a API possui, qual o formato do corpo que ela espera receber e o formato do corpo que ela devolve.
