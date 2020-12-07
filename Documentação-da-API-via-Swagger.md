@@ -6,3 +6,15 @@
 - Escolha um recurso e veja os endpoints disponíveis para ele, com seus devidos verbos HTTP, bem como a uri para acesso.
 
 ![](https://github.com/renatoredes/exemplos_api_rest/blob/adicao-swagger/screenshot/swagger_tela_endpoints_de_um_recurso.png)
+
+- Executando rerquest da lista de consultas.
+
+![](https://github.com/renatoredes/exemplos_api_rest/blob/adicao-swagger/screenshot/swagger_tela_listar_consultas.png)
+
+-- Em seguida.
+
+![](https://github.com/renatoredes/exemplos_api_rest/blob/adicao-swagger/screenshot/swagger_tela_listar_consultas_2.png)
+
+-- Por fim.
+
+![](https://github.com/renatoredes/exemplos_api_rest/blob/adicao-swagger/screenshot/swagger_tela_listar_consultas_3.png)
