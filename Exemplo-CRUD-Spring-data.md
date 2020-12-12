@@ -18,8 +18,8 @@ Exemplos utilizando:
 * JPQL através da anotação @Query <br />
 `
 JpaRepository
-
 `
+
 Os códigos estão devidamente comentados para melhor entendimento os mesmo devem ser alterados conforme a necessidade do usuário.<br />
 
 
