@@ -10,3 +10,17 @@ CRUD Spring data
 * Estamos evoluindo este exemplo 😀
 
 ![cat](https://github.com/renatoredes/exemplo_crud_jpa_api_padroes/blob/main/screenshot/entidade_medico_consulta.png)
+
+Exemplos utilizando:
+* Spring data <br />
+* Repositório customizado <br />
+* Spring specification <br />
+* JPQL através da anotação @Query <br />
+`
+JpaRepository
+
+`
+Os códigos estão devidamente comentados para melhor entendimento os mesmo devem ser alterados conforme a necessidade do usuário.<br />
+
+
+
