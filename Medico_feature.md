@@ -1,5 +1,17 @@
 # API Rest Crud Cadastro de médico 👨‍🔬
 
+Para acessar essa implementação você deve baixar a branch: medico_feature   <br />
+Passo 1 - git clone no projeto  <br />
+git clone https://github.com/renatoredes/exemplos_api_rest.git  <br />
+
+Passo 2 - git checkout medico_feature  <br />
+
+Passo 3 - Adicionar no application.properties suas configurações de banco de dados.<br />
+
+Passo 4 - Maven Update execultar o projeto.<br />
+
+Passo 5 - execultar no Postman as url para testar. <br />
+
 * Get - http://localhost:8080/api/v1/medico
 
 ```json
