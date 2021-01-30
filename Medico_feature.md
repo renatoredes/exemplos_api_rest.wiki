@@ -75,6 +75,28 @@ Passo 5 - execultar no Postman as url para testar. <br />
 }
 
 ```
+
+* PUT/ID - http://localhost:8080/api/v1/medico/1
+```json
+{
+    "id": 1,
+    "nome": "Lucas",
+    "sobreNome": "Ferreira Melo",
+    "rg": "",
+    "cpf": "95094752030",
+    "crmMedico": "1111111",
+    "especialidade": "Clinico geral",
+    "email": "medico@teste.com.br",
+    "laudoMedicos": [
+        {
+            "id": 1,
+            "descricaoLaudoMedico": "teste"
+        }
+    ]
+}
+
+```
+
 # Fluxo classes método crud médico 
 
 * Model: Medico
