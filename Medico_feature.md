@@ -1,6 +1,6 @@
 # API Rest Crud Cadastro de médico 👨‍🔬
 
-`
+```json
 [
     {
         "id": 1,
@@ -19,4 +19,4 @@
         ]
     }
 ]
-`
+```
