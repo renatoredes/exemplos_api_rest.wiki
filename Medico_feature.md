@@ -1,6 +1,7 @@
 # API Rest Crud Cadastro de médico 👨‍🔬
 
-Get - http://localhost:8080/api/v1/medico
+* Get - http://localhost:8080/api/v1/medico
+
 ```json
 [
     {
@@ -20,6 +21,25 @@ Get - http://localhost:8080/api/v1/medico
         ]
     }
 ]
+```
+* Post - http://localhost:8080/api/v1/medico
+```json
+    {
+       
+        "nome": "Lucas",
+        "sobreNome": "Ferreira",
+        "rg": "",
+        "cpf": "73498948059",
+        "crmMedico": "1111111",
+        "especialidade": "Clinico geral",
+        "email": "medico@teste.com.br",
+        "laudoMedicos": [
+            {
+                "descricaoLaudoMedico": "teste"
+            }
+        ]
+    }
+
 ```
 # Fluxo classes método crud médico 
 
