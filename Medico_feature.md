@@ -97,6 +97,10 @@ Passo 5 - execultar no Postman as url para testar. <br />
 
 ```
 
+* DELETE/ID http://localhost:8080/api/v1/medico/2
+```json
+ return 204 No Content
+```
 # Fluxo classes método crud médico 
 
 * Model: Medico
