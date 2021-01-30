@@ -1,1 +1,1 @@
-# API Rest Crud Cadastro de médico 🧑‍🔬🧑‍🔬
+# API Rest Crud Cadastro de médico 👨‍🔬
